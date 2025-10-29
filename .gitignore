@@ -1,0 +1,15 @@
+# Ignore big data files
+data/
+*.csv
+*.tsv
+*.zip
+*.json
+*.pkl
+*.h5
+*.pt
+*.ckpt
+
+# Ignore cache and logs
+__pycache__/
+*.log
+.ipynb_checkpoints/
